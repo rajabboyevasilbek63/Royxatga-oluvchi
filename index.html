@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O‘quv Kursi Boshqaruvi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>O‘quv Kursi Boshqaruvi</h1>
+
+    <div class="container">
+        <h2>Yangi o‘quvchi</h2>
+
+        <input type="text" id="name" placeholder="Ism familiya">
+        <input type="text" id="mentor" placeholder="Mentor">
+
+        <select id="gender">
+            <option>Erkak</option>
+            <option>Ayol</option>
+        </select>
+
+        <input type="date" id="birth">
+
+        <select id="subject">
+            <option>Ingliz tili</option>
+            <option>Matematika</option>
+            <option>Fizika</option>
+            <option>IT</option>
+        </select>
+
+        <select id="time">
+            <option>Ertalab</option>
+            <option>Kechqurun</option>
+        </select>
+
+        <select id="days">
+            <option>Juft kunlari</option>
+            <option>Toq kunlari</option>
+        </select>
+
+        <!-- 💰 -->
+        <select id="payment">
+            <option value="200000">200 000</option>
+            <option value="250000">250 000</option>
+            <option value="350000">350 000</option>
+            <option value="400000">400 000</option>
+            <option value="450000">450 000</option>
+            <option value="500000">500 000</option>
+        </select>
+
+        <!-- 💸 -->
+        <input type="number" id="debt" placeholder="Qarz (0-300000)" min="0" max="300000">
+
+        <!-- 📞 -->
+        <input type="text" id="phone" value="+998">
+
+        <button onclick="handleSubmit()">Qo‘shish</button>
+    </div>
+
+    <h2>Statistika</h2>
+    <canvas id="chart"></canvas>
+
+    <h2>Ro‘yxat</h2>
+    <div id="list"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
